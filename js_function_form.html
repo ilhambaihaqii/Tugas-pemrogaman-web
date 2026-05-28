@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function JavaScript</title>
+</head>
+
+<body>
+
+<script>
+
+    // function tanpa parameter
+    function salam() {
+        console.log("Selamat Pagi");
+        document.write("Selamat Pagi");
+    }
+
+    // memanggil function
+    salam();
+
+
+    // function dengan parameter
+    function salam_nama(nama, alamat) {
+        console.log("Selamat Pagi " + nama);
+
+        document.write("<br>Selamat Pagi " + nama);
+        document.write("<br>Alamat : " + alamat);
+    }
+
+    // memanggil function dengan parameter
+    salam_nama("John", "Jl. Merdeka No. 123");
+
+
+    // function dengan return value
+    function hitung_luas_persegi(sisi) {
+        let luas = sisi * sisi;
+        return luas;
+    }
+
+    // memanggil function dan menyimpan hasil
+    let sisi_persegi = 5;
+    let hasil = hitung_luas_persegi(sisi_persegi);
+
+    document.write("<br><br>Luas Persegi : " + hasil);
+
+</script>
+
+</body>
+</html>

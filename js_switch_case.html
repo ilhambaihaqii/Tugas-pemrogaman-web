@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switch Case Hari</title>
+</head>
+<body>
+
+<p id="tanggal"></p>
+
+<script>
+    // mengambil tanggal lengkap
+    let tanggal_lengkap = new Date();
+
+    // menampilkan tanggal
+    document.getElementById("tanggal").innerHTML =
+        "Tanggal : " + tanggal_lengkap;
+
+    // mengambil angka hari (0-6)
+    let hari = tanggal_lengkap.getDay();
+
+    let namaHari;
+
+    // switch case hari
+    switch (hari) {
+        case 0:
+            namaHari = "Minggu";
+            break;
+
+        case 1:
+            namaHari = "Senin";
+            break;
+
+        case 2:
+            namaHari = "Selasa";
+            break;
+
+        case 3:
+            namaHari = "Rabu";
+            break;
+
+        case 4:
+            namaHari = "Kamis";
+            break;
+
+        case 5:
+            namaHari = "Jumat";
+            break;
+
+        case 6:
+            namaHari = "Sabtu";
+            break;
+
+        default:
+            namaHari = "Hari tidak ditemukan";
+    }
+
+    // menampilkan hasil
+    document.write("<br>Hari ini adalah : " + namaHari);
+
+    // tampil di console
+    console.log("Hari ini adalah : " + namaHari);
+</script>
+
+</body>
+</html>
